@@ -15,4 +15,4 @@ This is an overview page created for practicing software documentation writing o
 
 > Next, we'll add an image to this documentation
 
-
+![This is Italy](https://github.com/AdityaDPackt/Technical-writing-practice/blob/main/holiday_housing.jpg)
