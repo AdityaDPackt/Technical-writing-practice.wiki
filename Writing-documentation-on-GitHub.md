@@ -13,4 +13,6 @@ This is an overview page created for practicing software documentation writing o
 | Aditya  | 28  | Packt |
 | Rutuja | 27  | Cognizant |
 
+> Next, we'll add an image to this documentation
+
 
