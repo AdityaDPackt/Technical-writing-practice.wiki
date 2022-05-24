@@ -1,0 +1,10 @@
+# Overview
+This is an overview page created for practicing software documentation writing on GitHub
+
+# Instructions
+1. Login to GitHub by going to https://github.com
+2. Sign-up or Sign-in and create a Git repository
+3. Provide a name to your repository, set it as Public, and play with the wiki page to learn writing on GitHub
+
+> This is a note
+
