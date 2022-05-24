@@ -6,5 +6,11 @@ This is an overview page created for practicing software documentation writing o
 2. Sign-up or Sign-in and create a Git repository
 3. Provide a name to your repository, set it as Public, and play with the wiki page to learn writing on GitHub
 
-> This is a note
+> Next, we'll use markdown to create tables
+
+| Name  | Age | Company |
+|:----:  |  ---:|  ---:|
+| Aditya  | 28  | Packt |
+| Rutuja | 27  | Cognizant |
+
 
