@@ -1,7 +1,7 @@
 > Creating a TOC in GitHub wiki
 # Table of Contents
-1. [Overview](Overview-of-the-page)
-2. [Instructions](Instructions-to-creating-a-repo)
+1. [Overview](#Overview-of-the-page)
+2. [Instructions](#Instructions-to-creating-a-repo)
 
 # Overview of the page
 This is an overview page created for practicing software documentation writing on GitHub
